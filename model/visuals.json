@@ -1,0 +1,62 @@
+{
+  "camera": {
+    "azimuthDegrees": 46.0,
+    "elevationDegrees": 22.0,
+    "verticalFovDegrees": 37.0,
+    "frameFill": 0.90,
+    "targetHeightFraction": 0.44,
+    "dragRadiansPerWidth": 1.9
+  },
+  "lighting": {
+    "cameraIso": 116.0,
+    "keyLux": 70000.0,
+    "fillLux": 21000.0,
+    "ambientLux": 15000.0,
+    "keyAngularRadiusDegrees": 4.0
+  },
+  "reveal": {
+    "introMs": 350,
+    "sweepEndMs": 1650,
+    "durationMs": 2000,
+    "bandHalfWidthM": 0.0065,
+    "edgeColorLinear": [1.0, 0.19, 0.022],
+    "edgeCoreColorLinear": [1.0, 0.68, 0.32],
+    "wireColorLinear": [0.105, 0.175, 0.21],
+    "wireAccentColorLinear": [0.035, 0.55, 0.67],
+    "wireWidthPixels": 0.75,
+    "wireOpacity": 0.56,
+    "arcBoost": 1.7
+  },
+  "ground": {
+    "gridColorLinear": [0.30, 0.34, 0.39],
+    "arcColorLinear": [1.0, 0.14, 0.017],
+    "shadowColorLinear": [0.10, 0.093, 0.084],
+    "gridSpacingM": 0.036,
+    "gridFadeRadiusM": 0.148,
+    "gridOpacity": 0.26,
+    "gridWidthPixels": 0.84,
+    "arcRadiusM": 0.118,
+    "arcHalfAngleRadians": 0.19,
+    "arcThicknessM": 0.0014,
+    "arcOpacity": 0.58,
+    "minimumShadowRadiusX": 0.024,
+    "minimumShadowRadiusZ": 0.022,
+    "shadowHeightFadeM": 0.026,
+    "contactShadowOpacity": 0.44,
+    "batteryHalo": {
+      "radiusM": 0.178,
+      "tubeRadiusM": 0.0036,
+      "glowReachM": 0.020,
+      "highlightRadiusM": 0.00085,
+      "trackWidthM": 0.0065,
+      "trackOpacity": 0.14,
+      "activeTrackOpacity": 0.55,
+      "glowOpacity": 0.46,
+      "headWidthTurns": 0.015,
+      "frameFill": 0.96,
+      "scanMs": 1000,
+      "adjustmentMs": 360,
+      "trackColor": "#C3C5C7"
+    }
+  }
+}
